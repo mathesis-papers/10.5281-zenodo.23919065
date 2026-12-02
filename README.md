@@ -33,15 +33,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23919065/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23919065-alikhani-griswold-section-4-3-connected-graphs-with-domination-root-4/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23919065/alikhani-griswold-2026-connected-minus-four-family/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23919065/alikhani-griswold-2026-connected-minus-four-family/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23919065-alikhani-griswold-section-4-3-connected-graphs-with-domination-root-4/alikhani-griswold-2026-connected-minus-four-family/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23919065-alikhani-griswold-section-4-3-connected-graphs-with-domination-root-4/alikhani-griswold-2026-connected-minus-four-family/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23919065/alikhani-griswold-2026-connected-minus-four-family/slides/) ([sources](books/alikhani-griswold-2026-connected-minus-four-family/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23919065/alikhani-griswold-2026-connected-minus-four-family/films/) ([sources](books/alikhani-griswold-2026-connected-minus-four-family/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23919065-alikhani-griswold-section-4-3-connected-graphs-with-domination-root-4/alikhani-griswold-2026-connected-minus-four-family/slides/) ([sources](books/alikhani-griswold-2026-connected-minus-four-family/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23919065-alikhani-griswold-section-4-3-connected-graphs-with-domination-root-4/alikhani-griswold-2026-connected-minus-four-family/films/) ([sources](books/alikhani-griswold-2026-connected-minus-four-family/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23919065/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23919065-alikhani-griswold-section-4-3-connected-graphs-with-domination-root-4/mathesis-materials.json).
 
 ## Book and formalization
 
